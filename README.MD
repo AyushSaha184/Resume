@@ -4,7 +4,7 @@ This repository contains the latest version of my professional resume, automatic
 
 ### 🔗 Quick Links
 
-* **[View Latest Resume (PDF)](https://github.com/AyushSaha184/Resume/releases/download/latest/Ayush_s_Resume.pdf)** *(Always points to the most up-to-date version)*
+* **[View Latest Resume (PDF)](https://github.com/AyushSaha184/Resume/releases/download/latestt/Resume.pdf)** *(Always points to the most up-to-date version)*
 
 ---
 **Current Projects:** Intelli Docs, Testa Code, Eval-MCp

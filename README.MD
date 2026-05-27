@@ -4,10 +4,10 @@ This repository contains the latest version of my professional resume, automatic
 
 ### 🔗 Quick Links
 
-* **[View Latest Resume (PDF)](https://github.com/AyushSaha184/Resume/releases/download/latestt/Resume.pdf)** *(Always points to the most up-to-date version)*
+* **[View Latest Resume (PDF)](https://github.com/AyushSaha184/Resume/releases/download/latestt/Resume.pdf)**
 
 ---
-**Current Projects:** Intelli Docs, Testa Code, Eval-MCp
+**Current Projects:** Intelli Docs, Testa Code, Eval-MCP
 
 * **Tech Stack:** Python, LangChain, LangGraph, FAISS, PostgreSQL, FastAPI
 * **GitHub:** [@ayushsaha184](https://github.com/ayushsaha184)
